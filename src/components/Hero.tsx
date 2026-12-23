@@ -20,10 +20,10 @@ export function Hero() {
               Md. Motaharul Islam
             </h1>
             <h2 className="text-2xl md:text-3xl text-blue-600 dark:text-blue-400 font-semibold mb-6">
-              Senior Laravel & Full-Stack Developer
+              Senior Full-Stack &amp; AI Systems Architect — 8+ Years
             </h2>
             <p className="text-xl md:text-2xl text-gray-700 dark:text-gray-300 mb-8 max-w-3xl mx-auto">
-              Building scalable SaaS platforms with secure, cloud-native solutions.
+              Architecting enterprise SaaS, real-time AI voice systems, cloud-native backends, and cross-platform web, desktop &amp; mobile apps deployed across Play Store, App Store, and TestFlight.
             </p>
           </div>
 

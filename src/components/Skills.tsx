@@ -1,90 +1,102 @@
-import { Server, Code, Cloud, Database, Wrench, Layout } from 'lucide-react';
+import { Server, Code, Cloud, Database, Bot, Layout, Smartphone } from 'lucide-react';
 
 export function Skills() {
   const skillCategories = [
     {
-      icon: Server,
-      title: 'Backend',
-      color: 'from-red-500 to-orange-500',
+      icon: Layout,
+      title: 'Frontend, Mobile & Desktop',
+      color: 'from-blue-500 to-cyan-500',
       skills: [
-        'PHP',
-        'Laravel (5–12.x)',
-        'REST APIs',
-        'Node.js',
-        'GraphQL',
-        'Microservices',
+        'TypeScript',
+        'React 19',
+        'Next.js',
+        'React Native / Expo',
+        'Flutter',
+        'Electron',
+        'Vue.js',
+        'Tailwind CSS',
+        'Three.js',
+        'PWA',
       ],
     },
     {
-      icon: Layout,
-      title: 'Frontend',
-      color: 'from-blue-500 to-cyan-500',
+      icon: Server,
+      title: 'Backend & API Architecture',
+      color: 'from-red-500 to-orange-500',
       skills: [
-        'React.js',
-        'Vue.js',
-        'TypeScript',
-        'Tailwind CSS',
-        'Bootstrap',
-        'JavaScript ES6+',
+        'NestJS',
+        'Python FastAPI',
+        'PHP / Laravel (5–12.x)',
+        'Node.js',
+        'GraphQL / AppSync',
+        'REST APIs',
+        'Microservices',
+        'TypeORM',
+        'WebSockets',
+      ],
+    },
+    {
+      icon: Bot,
+      title: 'AI Systems & Real-Time Voice',
+      color: 'from-indigo-500 to-purple-500',
+      skills: [
+        'Amazon Bedrock',
+        'Google Gemini Live API',
+        'Google ADK',
+        'WebRTC',
+        'Groq Whisper',
+        'Deepgram Live',
+        'AssemblyAI',
+        'AudioWorklet',
+        'RAG & Guardrails',
       ],
     },
     {
       icon: Cloud,
-      title: 'Cloud/DevOps',
+      title: 'Cloud, Serverless & DevOps',
       color: 'from-purple-500 to-pink-500',
       skills: [
-        'Linux Ubuntu',
-        'Virtual Machine',
-        'Google Cloud Server',
-        'GitHub Actions',
-        'Digital Ocean',
-        'Contabo Server',
-        'cPanel Hosting',
+        'AWS Serverless',
         'AWS Amplify',
         'AWS Lambda',
         'AWS Cognito',
-        'CloudWatch',
+        'Docker',
+        'GitHub Actions CI/CD',
         'Terraform',
+        'Google Cloud',
+        'Linux / Nginx',
         'GitLab CI/CD',
       ],
     },
     {
       icon: Database,
-      title: 'Databases',
+      title: 'Databases & Storage',
       color: 'from-green-500 to-teal-500',
       skills: [
-        'MySQL',
-        'DynamoDB',
-        'RDS',
         'PostgreSQL',
         'Redis',
+        'DynamoDB',
+        'MySQL',
+        'AWS RDS',
+        'MinIO / S3',
+        'MMKV (Offline-First)',
         'Database Optimization',
       ],
     },
     {
-      icon: Wrench,
-      title: 'Tools & Other',
+      icon: Code,
+      title: 'Mobile Delivery & Integrations',
       color: 'from-yellow-500 to-amber-500',
       skills: [
-        'Docker',
-        'WebSockets',
-        'Nginx/Apache',
-        'SSL Setup',
-        'Git',
-        'Firebase',
-      ],
-    },
-    {
-      icon: Code,
-      title: 'Integration',
-      color: 'from-indigo-500 to-blue-500',
-      skills: [
+        'Google Play Store',
+        'Apple App Store',
+        'iOS TestFlight',
+        'HL7 / FHIR',
+        'FCM / Notifee Push',
         'Payment Gateways',
-        'SMS APIs',
-        'Google Maps API',
-        'Third-party APIs',
-        'OAuth',
-        'Webhooks',
+        'OAuth / RBAC',
+        'WhatsApp (OpenWA)',
+        'Vitest / Automated QA',
       ],
     },
   ];
@@ -99,7 +111,7 @@ export function Skills() {
             </h2>
             <div className="w-20 h-1 bg-blue-600 mx-auto rounded-full"></div>
             <p className="mt-4 text-xl text-gray-600 dark:text-gray-400">
-              Technologies I work with to build exceptional solutions
+              Full-stack web, mobile, desktop, serverless cloud, and real-time AI architecture
             </p>
           </div>
 
@@ -137,9 +149,10 @@ export function Skills() {
           </div>
 
           <div className="mt-16 text-center">
-            <div className="inline-block bg-gradient-to-r from-blue-600 to-purple-600 text-white px-8 py-4 rounded-full shadow-lg">
-              <p className="text-lg font-semibold">
-                Constantly learning and adapting to new technologies
+            <div className="inline-flex items-center gap-3 bg-gradient-to-r from-blue-600 to-purple-600 text-white px-8 py-4 rounded-full shadow-lg">
+              <Smartphone className="w-5 h-5 shrink-0" />
+              <p className="text-base md:text-lg font-semibold">
+                End-to-end production shipping across Web, Desktop (Win/macOS) &amp; Mobile (Play Store, App Store &amp; TestFlight)
               </p>
             </div>
           </div>

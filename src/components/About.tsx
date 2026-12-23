@@ -38,15 +38,16 @@ export function About() {
           <div className="grid md:grid-cols-2 gap-12 items-center mb-16">
             <div className="space-y-6">
               <p className="text-lg text-gray-700 dark:text-gray-300 leading-relaxed">
-                With over 8 years of experience in scalable web development, I specialize in
-                building robust SaaS platforms and enterprise applications. My expertise spans
-                across backend architecture, API integration, and modern frontend technologies.
+                As a Senior Full-Stack &amp; AI Systems Architect with 8+ years of experience, I
+                design and ship production enterprise platforms, real-time AI voice workflows,
+                and multi-service cloud architectures across web, desktop, and mobile.
               </p>
               <p className="text-lg text-gray-700 dark:text-gray-300 leading-relaxed">
-                Currently serving as a Senior Programmer at Darco Technologies Ltd., I've
-                successfully delivered complex projects ranging from behavioral health platforms
-                to e-learning systems, leveraging cutting-edge technologies like AWS Amplify,
-                Laravel, and React.
+                Currently serving as a Senior Programmer at Darco Technologies Ltd., I architect
+                mission-critical systems spanning plugin-based hospital operations, behavioral
+                health SaaS with Amazon Bedrock &amp; Google Gemini Live API, Electron desktop
+                tools, and React Native / Flutter apps shipped to Play Store, App Store, and
+                TestFlight.
               </p>
               <div className="bg-blue-50 dark:bg-gray-800 p-6 rounded-lg border-l-4 border-blue-600">
                 <h3 className="font-semibold text-gray-900 dark:text-white mb-2 flex items-center gap-2">
